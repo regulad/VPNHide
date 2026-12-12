@@ -138,6 +138,12 @@ the hooks are firing.
 - **Not system-wide by design** — VPNHide must be enabled per app and must never
   be enabled for a VPN client, whose tunnel it would break.
 
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the models Claude Opus 4.8 and Claude Opus 5.5 was used to accelerate
+the iteration of this project.
+
 ## License
 
 [AGPLv3](LICENSE).
